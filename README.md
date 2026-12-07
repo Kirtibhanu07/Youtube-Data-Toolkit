@@ -1,4 +1,4 @@
-# YouTube Data Toolkit 2
+# YouTube Data Engineering & Analytics Automation
 
 A Google Sheets sidebar for collecting YouTube video metadata, playlist videos, channel uploads and a channel's playlist index. Jobs persist between sidebar sessions and write into new output tabs so source cells remain unchanged.
 
